@@ -1,0 +1,7 @@
+.secrets
+.env*
+art
+tests
+docs
+.next
+node_modules
