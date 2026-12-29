@@ -1,7 +1,7 @@
 .secrets
 .env*
-art
-tests
-docs
+/art
+/tests
+/docs
 .next
 node_modules
